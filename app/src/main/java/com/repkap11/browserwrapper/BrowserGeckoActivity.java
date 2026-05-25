@@ -75,7 +75,7 @@ public class BrowserGeckoActivity extends AppCompatActivity {
         });
 
         GeckoSessionSettings settings = new GeckoSessionSettings.Builder()
-                .usePrivateMode(true)
+                .usePrivateMode(false)
                 .useTrackingProtection(true)
                 .userAgentMode(GeckoSessionSettings.USER_AGENT_MODE_MOBILE)
 //                .userAgentOverride("")
