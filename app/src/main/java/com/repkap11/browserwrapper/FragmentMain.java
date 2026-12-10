@@ -236,7 +236,7 @@ public class FragmentMain extends Fragment {
 
         Intent launchIntent = context.getPackageManager().getLaunchIntentForPackage(settingsPackage);
         launchIntent.setClassName(settingsPackage, settingsClass);
-        launchIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_DOCUMENT);
+        launchIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_DOCUMENT | Intent.FLAG_ACTIVITY_RETAIN_IN_RECENTS);
         Uri uri = Uri.parse("urn:uuid:" + uuid);
         launchIntent.setData(uri);
         launchIntent.putExtra(BrowserGeckoActivity.EXTRA_URL, url);

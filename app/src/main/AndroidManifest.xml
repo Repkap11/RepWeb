@@ -34,6 +34,7 @@
             android:enableOnBackInvokedCallback="false"
             android:exported="true"
             android:resizeableActivity="true"
+            android:documentLaunchMode="intoExisting"
             android:taskAffinity="com.repkap11.browserwrapper.browser_gecko"
             android:windowSoftInputMode="stateUnspecified|adjustResize" />
 
@@ -41,6 +42,7 @@
             android:name=".BrowserWebViewActivity"
             android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize"
             android:exported="true"
+            android:documentLaunchMode="intoExisting"
             android:taskAffinity="com.repkap11.browserwrapper.browser_webview"
             android:windowSoftInputMode="stateUnspecified|adjustResize" />
 
